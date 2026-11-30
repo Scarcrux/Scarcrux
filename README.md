@@ -4,7 +4,7 @@ I'm Jonathan Scarpelli. Through my startup, [Scarcrux](https://scarcrux.com), I 
 
 ### Built at Scarcrux
 
-[Commandem](https://commandem.ai): a local-first, open-source agentic orchestrator for Claude, Codex and more. Free public beta in early December.
+[Commandem](https://commandem.ai): a local-first, open-source agentic orchestrator for Claude, Codex and any ACP-compatible agent. Free public beta in early December.
 
 [Pathem](https://scarcrux.com/projects/pathem): a fast, native, dual-pane file manager for macOS. Free and open source: [download](https://github.com/Scarcrux/Pathem/releases/latest) · [source](https://github.com/Scarcrux/Pathem).
 
