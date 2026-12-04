@@ -41,3 +41,5 @@ Working manuscripts, not peer reviewed.
 [What a machine learning score needs to tell you](https://www.scarpelli.ai/articles/evaluating-ml)
 
 </td></tr></table>
+
+<p align="right"><img src="https://badge.scarcrux.com/profile-views.svg" alt="Profile views"></p>
