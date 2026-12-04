@@ -42,4 +42,4 @@ Working manuscripts, not peer reviewed.
 
 </td></tr></table>
 
-<p align="right"><img src="https://badge.scarcrux.com/profile-views.svg" alt="Profile views"></p>
+<img src="https://badge.scarcrux.com/profile-views.svg" width="1" height="1" alt="">
